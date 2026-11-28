@@ -32,7 +32,7 @@ No install/build is needed to serve the committed widget. Existing `public/`
 is preserved **historical Jukebox prior art**; the new entry is `widget.html`,
 not that legacy Polygon/MintMe application. Root `index.html` serves the same
 actual widget for tagged-site rendering; historical `public/index.html` is
-unchanged. The legacy root dependencies are
+preserved (its About copy marks the old chains retired). The legacy root dependencies are
 not a worker deployment. Do not enter wallet secrets or IPFS credentials in
 configuration or source.
 
@@ -158,7 +158,9 @@ release, announcement or production restart was performed.
 ## Historical Jukebox prior art and credits (preserved)
 
 The legacy material below documents the earlier application, not the current
-standalone widget configuration or a claim that it runs on Polygon/MintMe.
+standalone widget configuration. Everything now runs on **Base**; the Polygon,
+Optimism and MintMe deployments, tokens and links below are **retired** and kept
+only as history. Do not send funds to them.
 
 <div  style="font-family: 'Comic Sans MS', cursive; font-size: 24px; color: white; background-color: black; padding: 10px;" align="center">
     <img src="https://bafybeic5bvnkjejuxbogn2n7lyzfyf5l6glgzrxkidjwj4yvhyci5haoca.ipfs.w3s.link/PolygonLogo.png" alt="Ens_Eth_Breathe Logo" width="100" height="100">
@@ -179,7 +181,7 @@ standalone widget configuration or a claim that it runs on Polygon/MintMe.
 <div>
     <p>
     This ain't your Grandma's Jukebox! Check out the <a href="https://thejollylama.github.io/JollyJukeBox/public/" target="_blank">Decent JukeBox </a> to play around with some tunes and see what's possible with Web3!</p>
-    <p>While you're listening, come join the community and get on the books at <a href="https://www.mintme.com/token/DecentJukebox">Decent Jukebox on MintMe</a>.</p>
+    <p>While you're listening, come join the community and get on the books at <a href="https://www.mintme.com/token/DecentJukebox">Decent Jukebox on MintMe</a> (retired; Base is the current home).</p>
     <p>
     🎶🎶 Enjoy the tunes! 🎶🎶
     </p>
@@ -212,7 +214,7 @@ standalone widget configuration or a claim that it runs on Polygon/MintMe.
     <p>
     MetaMask also allows users to store and manage account keys, broadcast transactions, send and receive cryptocurrencies, and securely connect to decentralized applications through a compatible web browser or mobile app.
     </p>
-    <p>Decent Jukebox currently opperates on the Polygon and Mintme chains. Chain information can always be found and verified at <a href="https://chainlist.org/" target="_blank">Chainlist.org</a> to ensure your metamask is connected to the proper endpoints.</p>
+    <p>Decent Jukebox now runs on Base (chain ID 8453); the earlier Polygon and MintMe deployments are retired. Chain information can always be found and verified at <a href="https://chainlist.org/" target="_blank">Chainlist.org</a> to ensure your metamask is connected to the proper endpoints.</p>
     
 </div>
 
@@ -246,7 +248,10 @@ standalone widget configuration or a claim that it runs on Polygon/MintMe.
     </p>
 </div>
 
-# Relevant Contracts and Git repos to the Project
+# Retired legacy contracts and Git repos (history only)
+
+These Polygon, Optimism and MintMe records are retired and not used. Base is the current home.
+
 <a href="https://eclipsingbinary.github.io/ECLIPSEJukeBox/public/" target="_blank">Eclipse's Jukebox (V1.2.3 on Polygon)</a>
 [Decent JukeBox V1.2.3 on Polygon](https://polygonscan.com/address/0xbD01c10490BA3E99bCf7ab4B06dDa3A80B79AC7C)
 
@@ -284,7 +289,7 @@ If you have any questions or suggestions, feel free to reach out to us at [jolly
 
 _________________________🦟________________________________________________________🕷️____
 
-🪲 Found a bug? 🦟 [Open an issue](https://github.com/TheJollyLaMa/JollyJukeBox/issues/new/choose)🐜 and check out 🐞 our bug bounty on 🐜 [MintMe]("https://www/mintme.com/tokens/DecentJukebox") 🐛
+🪲 Found a bug? 🦟 [Open an issue](https://github.com/TheJollyLaMa/JollyJukeBox/issues/new/choose)🐜 and check out 🐞 our retired bug bounty on 🐜 [MintMe]("https://www/mintme.com/tokens/DecentJukebox") (legacy; Base is the current home) 🐛
 
 
 
