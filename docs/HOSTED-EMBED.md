@@ -65,7 +65,7 @@ Public GETs often return `Access-Control-Allow-Origin: *`; a working catalog is
 **not** proof that saving playlists is allowed.
 
 For this product's release, request the Agency Pages origin
-`https://a-decent-agency.github.io` (the `/DecentJukebox/` repository path is
+`https://decentagency.space` (the `/DecentJukebox/` repository path is
 excluded), plus each **actual browser origin** used to serve
 `djuke.decentagency.eth`, for example `https://djuke.decentagency.eth.limo` when
 using that gateway. The ENS name alone is not a browser-origin approval; direct
